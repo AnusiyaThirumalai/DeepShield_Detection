@@ -1,0 +1,9 @@
+anu/
+datasets/
+model/
+*.pth
+*.h5
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.vscode/
